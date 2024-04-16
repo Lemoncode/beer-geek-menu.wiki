@@ -28,6 +28,9 @@ El restaurante puede modificar disponibilidad.
 
 > Más adelante dejaríamos que introdujera otras cervezas o descripciones etc...
 
+## Páginas
+> [Prototipo Baja Fidelidad](./prototipo Baja Fidelidad)
+
 ## Otros
 
 Aquí puedo contactar con Bodecall y ver si podemos colaborar con ellos.
