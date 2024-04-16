@@ -29,7 +29,7 @@ El restaurante puede modificar disponibilidad.
 > Más adelante dejaríamos que introdujera otras cervezas o descripciones etc...
 
 ## Páginas
-> [Prototipo Baja Fidelidad](./prototipo Baja Fidelidad)
+> [Prototipo Baja Fidelidad](./Prototipo-Baja-Fidelidad)
 
 ## Otros
 
